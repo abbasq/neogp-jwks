@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS512",
+      "kid": "neogp-dev-1",
+      "n": "oR4Kw7Uf6Oc0_lqhP-9t8dRZlWSxaGEEifVQgJ78XUv3aN95gd_YFyLT716I_YBrN0yNiHqO5TgY8fn42yxRQPD9OMlROBBnXXu_qfVQE39ZXBX03bR4_2QhPyC4XwrcMzppacbG-R4A-NT59mL7UvwEToqavbutZ-r0CYBwClB_UCv5GlTcxwupeDbbRuPBeD_mpR7yZA63vunuguMKpc7O4IeowcD6j-OpewiMwdCkZz0uhXFjTIvZHVivkFYI0XSUh5JygcDoSiZiyi2RxZPq9v9S8OtSFkYfJx__D7AzX45R5fUYPUYQtz1dal0-gLnbhizE-J_IqDeOhCDJx8VQyYqq8dXesZuFtmmkrVq8ZQSjdftln0EROF_95npm5u14rU2UxBG-72zrxNQf20VwHd2JV2d5kd7ON2NJiPIIPqM5dDURjP6jYK2Zgu3s9Trg0trJc_fC7URbGR-UUC4nMbtGVROeq_NZjsb1DHLuPkqSu8DU-aUoj36WXeu9YF5tZxirNFPCQunG0qLHA4mXpfAJsKiiYfIUohO-lMnbGe6j809bCEj-y8TQ67221P8F8WOVZsuLarkTuR41O-1FdI4A_gxvQ--qvqlpdXc-rhdODB_zK4RnzruHilfA5ZLjeI9A3G61FD6cAtN1hzwYJfgc0eD_ohLD3OB-WBU",
+      "e": "AQAB"
+    }
+  ]
+}
